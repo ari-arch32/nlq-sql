@@ -1,0 +1,8 @@
+# Python 3.14.4, per NLQ-SQL.md
+fastapi==0.136.1
+uvicorn[standard]==0.38.0
+pydantic-settings==2.12.0
+python-multipart==0.0.20
+langchain==1.2.17
+langchain-anthropic==1.4.2
+python-dotenv==1.2.2

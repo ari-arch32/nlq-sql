@@ -1,0 +1,26 @@
+[project]
+name = "nlq-sql-poc"
+version = "0.1.0"
+description = "Natural language to SQL PoC over uploaded Excel workbooks."
+requires-python = "==3.14.4"
+dependencies = [
+    "fastapi==0.136.1",
+    "uvicorn[standard]==0.38.0",
+    "pydantic-settings==2.12.0",
+    "python-multipart==0.0.20",
+    "langchain==1.2.17",
+    "langchain-anthropic==1.4.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.0.3",
+    "httpx==0.28.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.setuptools.packages.find]
+include = ["backend*"]
